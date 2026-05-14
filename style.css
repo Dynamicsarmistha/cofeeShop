@@ -1,0 +1,77 @@
+*{
+	background-image: url('./images/coffeetile.jpg');
+	font-family:calibri;
+}
+
+#img1{
+	width: 100%;
+}
+#row{
+	display: flex;
+	justify-content: space-evenly;
+}
+marquee{
+	color: yellow;
+	font-size: 20px;
+	cursor: pointer;
+}
+
+#id1{
+     text-align: center;
+     font-family: arial;
+     color: yellow;
+     animation: kf 2s infinite;
+ }
+@keyframes kf {
+	0% {
+ 		transform: scale(1);
+ 		color: yellow;
+ 	}
+	50% {
+		transform: scale(1.20);
+		color:cyan;
+	}
+	100% {
+		transform: scale(1);
+		color: yellow;
+	}
+}
+#col1{
+	width: 15%;
+	position: relative;
+}
+#col1 img{
+	position: absolute;
+ 	top: 50%;
+  	left: 50%;
+  	transform: translate(-50%, -50%);
+}
+#col1 img:hover{
+ 	transition: 1s ease;
+    box-shadow: 0 5px 30px greenyellow;
+    cursor: pointer;
+}
+#col2{
+	width: 35%;
+}
+h2{
+	color: white;
+}
+p{
+	color: white;
+	text-align: justify;
+}
+h2:hover{
+	color: yellow;
+	text-align: justify;
+}
+p:hover{
+	color: white;
+	text-align: justify;
+	font-size: 20px;
+	transition: 2s;
+	cursor: pointer;
+}
+h3{
+	color: white;
+}
